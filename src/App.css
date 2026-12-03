@@ -1,0 +1,19 @@
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  min-height: 100vh;
+  padding: 30px;
+  box-sizing: border-box;
+  background-color: rgb(202, 222, 204);
+}
+
+section {
+  background-color: rgb(237, 189, 225);
+  width: 250px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
